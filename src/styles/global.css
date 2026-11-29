@@ -957,6 +957,46 @@ blockquote {
   margin-bottom: 22px;
 }
 
+.prose table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 28px 0 34px;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 14px;
+  background: #fff;
+  font-size: .94rem;
+  line-height: 1.6;
+  scrollbar-color: #93a8bc #edf2f6;
+}
+
+.prose th,
+.prose td {
+  min-width: 112px;
+  padding: 13px 15px;
+  border-bottom: 1px solid #e5ebf1;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose thead th {
+  background: #edf3f8;
+  color: var(--navy-deep);
+  font-size: .88rem;
+  font-weight: 800;
+}
+
+.prose tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+.prose tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
 .prose ul,
 .prose ol {
   display: grid;
